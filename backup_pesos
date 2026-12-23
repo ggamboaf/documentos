@@ -1,0 +1,19 @@
+{
+	"drop_chance": {
+		"normal": 0.50,
+		"boss": 1.00
+	},
+	"qty_range": [1, 3],
+	"normal": [
+		{ "max_level": 10,  "weights": { "SMALL": 50 } },
+		{ "max_level": 20,  "weights": { "SMALL": 30, "MEDIUM": 20 } },
+		{ "max_level": 30,  "weights": { "SMALL": 15, "MEDIUM": 25, "LARGE": 10 } },
+		{ "max_level": 999, "weights": { "SMALL": 7, "MEDIUM": 17, "LARGE": 25 } }
+	],
+	"boss": [
+		{ "max_level": 10,  "weights": { "SMALL": 25, "MEDIUM": 15, "LARGE": 6, "SPECIAL": 4 } },
+		{ "max_level": 20,  "weights": { "SMALL": 15, "MEDIUM": 17, "LARGE": 10, "SPECIAL": 7 } },
+		{ "max_level": 30,  "weights": { "SMALL": 7, "MEDIUM": 15, "LARGE": 15, "SPECIAL": 12 } },
+		{ "max_level": 999, "weights": { "SMALL": 5, "MEDIUM": 10, "LARGE": 17, "SPECIAL": 17 } }
+	]
+}
