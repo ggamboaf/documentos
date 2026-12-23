@@ -1,6 +1,6 @@
 {
 	"drop_chance": {
-		"normal": 0.15,
+		"normal": 0.25,
 		"boss": 0.50
 	},
 	"qty_range": [1, 3],
