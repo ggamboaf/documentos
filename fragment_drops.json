@@ -3,7 +3,7 @@
 		"normal": 0.15,
 		"boss": 0.50
 	},
-	"qty_range": [0, 3],
+	"qty_range": [1, 3],
 	"normal": [
 		{ "max_level": 10,  "weights": { "SMALL": 50 } },
 		{ "max_level": 20,  "weights": { "SMALL": 30, "MEDIUM": 20 } },
